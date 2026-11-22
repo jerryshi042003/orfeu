@@ -580,6 +580,203 @@
    },
    "why": "Cantopop is Hong Kong's own pop music, sung in Cantonese, and Central's skyline is the backdrop the genre grew up against.",
    "status": "ok"
+  },
+  {
+   "date": "2026-11-24",
+   "culture": {
+    "genre": "fado",
+    "reel": "https://www.instagram.com/reel/DdUupfMjPjg/",
+    "caption": "Joana Amendoeira · Fama d'Alfama, Lisbon",
+    "name": "Fado",
+    "spotify": "playlist/6MnvScsakQ1RlDtY2FdnrR",
+    "playlistTitle": "The Pulse of Fado",
+    "wiki": "https://en.wikipedia.org/wiki/Fado",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Old_Portuguese_Tiles_O_Fado_%282861589727%29.jpg/1280px-Old_Portuguese_Tiles_O_Fado_%282861589727%29.jpg",
+    "credit": "Old Portuguese Tiles O Fado (2861589727) · Pedro Simões from Lisboa, Portugal · CC BY 2.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Old_Portuguese_Tiles_O_Fado_(2861589727).jpg"
+   },
+   "place": {
+    "place": "porto",
+    "reel": "https://www.instagram.com/reel/DdUU-FYM-ZE/",
+    "caption": "Sergio Newton · Dom Luís I Bridge",
+    "name": "Porto",
+    "country": "Portugal",
+    "spotify": "playlist/3TGX7LkGQOQIACch03Tl8S",
+    "playlistTitle": "The Sound of Porto PT"
+   },
+   "why": "Fado grew up in Portugal's port taverns, and it is still sung in the old riverside cellars of Porto's Ribeira.",
+   "status": "rejected",
+   "problems": [
+    "the site already has this date"
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "culture": {
+    "genre": "salsa",
+    "reel": "https://www.instagram.com/reel/DGew6KGNoFz/",
+    "caption": "EL MULATO · salsa club",
+    "name": "Salsa",
+    "spotify": "playlist/6VzySrA2aSOPu7nuCeGwv3",
+    "playlistTitle": "The Pulse of Salsa",
+    "wiki": "https://en.wikipedia.org/wiki/Salsa_music",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/2006-06-03_Congas1.JPG/1280px-2006-06-03_Congas1.JPG",
+    "credit": "2006-06-03 Congas1 · Stephan Czuratis (Jazz-face at de.wikipedia · CC BY-SA 3.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2006-06-03_Congas1.JPG"
+   },
+   "place": {
+    "place": "new-york",
+    "reel": "https://www.instagram.com/reel/DdQdLRXO6Jv/",
+    "caption": "Arif Hakim · Times Square",
+    "name": "New York, New York",
+    "country": "United States",
+    "spotify": "playlist/4vH8Fb8fmgM4NELtVHIJQj",
+    "playlistTitle": "The Sound of New York New York US"
+   },
+   "why": "New York gave salsa its name and its Fania sound, and its Latin clubs and street parties still run on it.",
+   "status": "rejected",
+   "problems": [
+    "the site already has this date"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "culture": {
+    "genre": "forro",
+    "reel": "https://www.instagram.com/reel/DJIp4TTO33K/",
+    "caption": "Jehann Câmara · Moto Libre, Praia de Iracema",
+    "name": "Forró",
+    "spotify": "playlist/1jXpmBWRuAhEZTIuUNJDq5",
+    "playlistTitle": "The Pulse of Forró",
+    "wiki": "https://en.wikipedia.org/wiki/Forr%C3%B3",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Caruaru-S%C3%A3o-Jo%C3%A3o-2005-Trio-forr%C3%B3.jpg/1280px-Caruaru-S%C3%A3o-Jo%C3%A3o-2005-Trio-forr%C3%B3.jpg",
+    "credit": "Caruaru-São-João-2005-Trio-forró · Patrick - Patrick · CC BY-SA 3.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Caruaru-S%C3%A3o-Jo%C3%A3o-2005-Trio-forr%C3%B3.jpg"
+   },
+   "place": {
+    "place": "fortaleza",
+    "reel": "https://www.instagram.com/reel/DbjULPlp64k/",
+    "caption": "Beira Mar de Todos · Beira-Mar",
+    "name": "Fortaleza",
+    "country": "Brazil",
+    "spotify": "playlist/2xE5Z5pnvyNLKoo1kCkwFe",
+    "playlistTitle": "The Sound of Fortaleza BR"
+   },
+   "why": "Forró is the dance music of Brazil's Northeast, and Fortaleza's beachfront bars and squares fill with couples dancing it every weekend.",
+   "status": "rejected",
+   "problems": [
+    "the site already has this date"
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "culture": {
+    "genre": "cool-jazz",
+    "name": "Cool Jazz",
+    "spotify": "playlist/6jhnlqY3ZFvNDGHG5SR1tt",
+    "playlistTitle": "The Pulse of Cool Jazz",
+    "wiki": "https://en.wikipedia.org/wiki/Cool_jazz",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Dave_Brubeck_Quartet_1962.jpg/1280px-Dave_Brubeck_Quartet_1962.jpg",
+    "credit": "Dave Brubeck Quartet 1962 · Associated Booking Corporation (management) · Public domain",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Dave_Brubeck_Quartet_1962.jpg"
+   },
+   "place": {
+    "place": "san-francisco",
+    "reel": "https://www.instagram.com/reel/DIHPNHAP6Tg/",
+    "caption": "Barry L Bonds · Golden Gate Bridge",
+    "name": "San Francisco, California",
+    "country": "United States",
+    "spotify": "playlist/7lP1NljSSmtIezSvXaRu1M",
+    "playlistTitle": "The Sound of San Francisco California US"
+   },
+   "why": "Cool jazz found a West Coast home in San Francisco, where Brubeck and Guaraldi shaped its calm, classical side.",
+   "status": "rejected",
+   "problems": [
+    "the site already has this date"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "culture": {
+    "genre": "chanson",
+    "name": "Chanson",
+    "spotify": "playlist/2uiLnBcGtS2U8GcMWzHxqb",
+    "playlistTitle": "The Pulse of Chanson",
+    "wiki": "https://en.wikipedia.org/wiki/Chanson",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Mireille_Mathieu_Hamburg_1971_001.jpg/1280px-Mireille_Mathieu_Hamburg_1971_001.jpg",
+    "credit": "Mireille Mathieu Hamburg 1971 001 · Heinrich Klaffs · CC BY-SA 2.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Mireille_Mathieu_Hamburg_1971_001.jpg"
+   },
+   "place": {
+    "place": "paris",
+    "reel": "https://www.instagram.com/reel/DblefeLooUx/",
+    "caption": "sajad_r1988 · River Seine, Eiffel Tower",
+    "name": "Paris",
+    "country": "France",
+    "spotify": "playlist/2sxvQMwzAo9yjbDVBxufmh",
+    "playlistTitle": "The Sound of Paris FR"
+   },
+   "why": "Chanson is Paris's lyric song tradition, from the cabarets of Montmartre to singers still busking along the Seine.",
+   "status": "rejected",
+   "problems": [
+    "the site already has this date"
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "culture": {
+    "genre": "nueva-cancion",
+    "name": "Nueva Canción",
+    "spotify": "playlist/2vUmhvaWg0fpCOEIUz5whL",
+    "playlistTitle": "The Pulse of Nueva Canción",
+    "wiki": "https://en.wikipedia.org/wiki/Nueva_canci%C3%B3n",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Mercedes_Sosa%2C_1967.jpg/1280px-Mercedes_Sosa%2C_1967.jpg",
+    "credit": "Mercedes Sosa, 1967 · Kroon, Ron for Anefo · CC BY-SA 3.0 nl",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Mercedes_Sosa,_1967.jpg"
+   },
+   "place": {
+    "place": "santiago",
+    "reel": "https://www.instagram.com/reel/DZQIg-ORAH1/",
+    "caption": "Ludmila Alo · Cerro San Cristóbal",
+    "name": "Santiago",
+    "country": "Chile",
+    "spotify": "playlist/1YKDzk8dulhTk8BfLjZlGS",
+    "playlistTitle": "The Sound of Santiago CL"
+   },
+   "why": "Nueva canción was born in Santiago's peñas, where Violeta Parra's folk revival turned song into social testimony.",
+   "status": "rejected",
+   "problems": [
+    "the site already has this date"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "culture": {
+    "genre": "dansband",
+    "reel": "https://www.instagram.com/reel/DcpArbdq7Y9/",
+    "caption": "Anders Karlsson · Sägnernas hus",
+    "name": "Dansband",
+    "spotify": "playlist/3RM9h63J28pBIbWpaz1zhd",
+    "playlistTitle": "The Pulse of Dansband",
+    "wiki": "https://en.wikipedia.org/wiki/Dansband",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kikki_Danielsson.JPG/1280px-Kikki_Danielsson.JPG",
+    "credit": "Kikki Danielsson · Daniel Åhs Karlsson · CC BY 3.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Kikki_Danielsson.JPG"
+   },
+   "place": {
+    "place": "malmo",
+    "reel": "https://www.instagram.com/reel/DdhLEnGoDeb/",
+    "caption": "Memi · Turning Torso",
+    "name": "Malmö",
+    "country": "Sweden",
+    "spotify": "playlist/2c461jSEIu6U6SUDsJZsQJ",
+    "playlistTitle": "The Sound of Malmö SE"
+   },
+   "why": "Dansband is Sweden's dance-hall music, and Malmö's halls and folk parks in Skåne have kept couples dancing to it for decades.",
+   "status": "rejected",
+   "problems": [
+    "the site already has this date"
+   ]
   }
  ]
 }

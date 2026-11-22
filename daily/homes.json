@@ -115,6 +115,20 @@
   ],
   "cantopop": [
    "Hong Kong"
+  ],
+  "chanson": [
+   "France"
+  ],
+  "nueva-cancion": [
+   "Argentina",
+   "Chile",
+   "Cuba",
+   "Uruguay"
+  ],
+  "dansband": [
+   "Sweden",
+   "Norway",
+   "Denmark"
   ]
  }
 }
