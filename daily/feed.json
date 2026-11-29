@@ -777,6 +777,32 @@
    "problems": [
     "the site already has this date"
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "culture": {
+    "genre": "irish-folk",
+    "reel": "https://www.instagram.com/reel/Dfy_B27jlos/",
+    "caption": "Sin é cork · Sin É pub, Cork",
+    "name": "Irish Folk",
+    "spotify": "playlist/64p4YbsKAEENKDHyrhqT8g",
+    "playlistTitle": "The Pulse of Irish Folk",
+    "wiki": "https://en.wikipedia.org/wiki/Irish_traditional_music",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Clannad_on_stage_at_Leeds_Folk_Festival%2C_UK%2C_1982_%28photograph_by_Tony_Rees%29_%284%29.jpg/1280px-Clannad_on_stage_at_Leeds_Folk_Festival%2C_UK%2C_1982_%28photograph_by_Tony_Rees%29_%284%29.jpg",
+    "credit": "Clannad on stage at Leeds Folk Festival, UK, 1982 (photograph by Tony… · Tony 1212 · CC BY 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Clannad_on_stage_at_Leeds_Folk_Festival,_UK,_1982_(photograph_by_Tony_Rees)_(4).jpg"
+   },
+   "place": {
+    "place": "cork",
+    "reel": "https://www.instagram.com/reel/DRrXdOvDb5P/",
+    "caption": "Craving Cork · Patrick Street",
+    "name": "Cork",
+    "country": "Ireland",
+    "spotify": "playlist/7MP9B2RvfJ3WgicvuX7U3E",
+    "playlistTitle": "The Sound of Cork IE"
+   },
+   "why": "Irish traditional music lives in Cork's pub sessions, and Sin É hosts the Lee Sessions with trad played seven days a week.",
+   "status": "ok"
   }
  ]
 }
