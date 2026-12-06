@@ -803,6 +803,183 @@
    },
    "why": "Irish traditional music lives in Cork's pub sessions, and Sin É hosts the Lee Sessions with trad played seven days a week.",
    "status": "ok"
+  },
+  {
+   "date": "2026-12-08",
+   "culture": {
+    "genre": "rebetiko",
+    "reel": "https://www.instagram.com/reel/DHtSUfYusIG/",
+    "caption": "Konstantinos Revelas · Votanikos",
+    "name": "Rebetiko",
+    "spotify": "playlist/3p3vjJdI1ODhbEjG8ZowBJ",
+    "playlistTitle": "The Pulse of Rebetiko",
+    "wiki": "https://en.wikipedia.org/wiki/Rebetiko",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Rembetes_Karaiskaki_1933.jpg/1280px-Rembetes_Karaiskaki_1933.jpg",
+    "credit": "Rembetes Karaiskaki 1933 · Unknown author · FAL",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Rembetes_Karaiskaki_1933.jpg"
+   },
+   "place": {
+    "place": "thessaloniki",
+    "reel": "https://www.instagram.com/reel/DKEbeNUMamb/",
+    "caption": "Mario Maev · White Tower",
+    "name": "Thessaloniki",
+    "country": "Greece",
+    "spotify": "playlist/2jM4ZTuuoTHGolB1XPVubz",
+    "playlistTitle": "The Sound of Thessaloníki GR"
+   },
+   "why": "Rebetiko was carried to Thessaloniki by refugees from Asia Minor, and Tsitsanis wrote its anthem Sinefiasmeni Kyriaki in the city.",
+   "status": "ok"
+  },
+  {
+   "date": "2026-12-09",
+   "culture": {
+    "genre": "canzone-napoletana",
+    "name": "Canzone Napoletana",
+    "spotify": "playlist/5vT1SylGnuan9hNgh4jmkV",
+    "playlistTitle": "The Pulse of Canzone Napoletana",
+    "wiki": "https://en.wikipedia.org/wiki/Canzone_napoletana",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Tipi_Napoletani_-_Serenata_%28Naples%2C_Boy_and_old_man_playing_serenade%29_-_Old_postcard.jpg/1280px-Tipi_Napoletani_-_Serenata_%28Naples%2C_Boy_and_old_man_playing_serenade%29_-_Old_postcard.jpg",
+    "credit": "Tipi Napoletani - Serenata (Naples, Boy and old man playing serenade)… · Anonymous Unknown author · Public domain",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Tipi_Napoletani_-_Serenata_(Naples,_Boy_and_old_man_playing_serenade)_-_Old_postcard.jpg"
+   },
+   "place": {
+    "place": "naples",
+    "reel": "https://www.instagram.com/reel/DVUBN58jGGn/",
+    "caption": "MariaRita · Lungomare Caracciolo",
+    "name": "Naples",
+    "country": "Italy",
+    "spotify": "playlist/74unPCRNqKUxCGhE6SegNr",
+    "playlistTitle": "The Sound of Naples IT"
+   },
+   "why": "The Neapolitan song tradition was born in Naples, and its singers still perform it in the city's restaurants and on its Lungomare.",
+   "status": "ok"
+  },
+  {
+   "date": "2026-12-10",
+   "culture": {
+    "genre": "luk-thung",
+    "reel": "https://www.instagram.com/reel/DI1H0OXPmvu/",
+    "caption": "Fon Thanasoonthorn · Bangkok",
+    "name": "Luk Thung",
+    "spotify": "playlist/6MslyOrYueYGlzlUsxJqSP",
+    "playlistTitle": "The Pulse of Luk Thung",
+    "wiki": "https://en.wikipedia.org/wiki/Luk_thung",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/%E0%B9%80%E0%B8%88%E0%B8%99%E0%B8%A0%E0%B8%9E_%E0%B8%88%E0%B8%9A%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%A7%E0%B8%99%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%93.jpg/1280px-%E0%B9%80%E0%B8%88%E0%B8%99%E0%B8%A0%E0%B8%9E_%E0%B8%88%E0%B8%9A%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%A7%E0%B8%99%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%93.jpg",
+    "credit": "เจนภพ จบกระบวนวรรณ · Mr. Muangthai Pattarathawong · CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%99%E0%B8%A0%E0%B8%9E_%E0%B8%88%E0%B8%9A%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%A7%E0%B8%99%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%93.jpg"
+   },
+   "place": {
+    "place": "bangkok",
+    "reel": "https://www.instagram.com/reel/DfPybHkzZTR/",
+    "caption": "Meaghan Cross · Grand Palace, Chao Phraya River",
+    "name": "Bangkok",
+    "country": "Thailand",
+    "spotify": "playlist/3YIvuZgWEk5QHhaHVE3D84",
+    "playlistTitle": "The Sound of Bangkok TH"
+   },
+   "why": "Luk thung, Thailand's music of rural life and migration, is heard all over Bangkok, the city its singers move to in search of work.",
+   "status": "ok"
+  },
+  {
+   "date": "2026-12-11",
+   "culture": {
+    "genre": "cumbia",
+    "reel": "https://www.instagram.com/reel/DYtCg9SRUbT/",
+    "caption": "Rene Cordoba Ardila · Centro Comercial La Central, Medellin",
+    "name": "Cumbia",
+    "spotify": "playlist/6KHtUiAdkgNioB5bCWHBZX",
+    "playlistTitle": "The Pulse of Cumbia",
+    "wiki": "https://en.wikipedia.org/wiki/Cumbia"
+   },
+   "place": {
+    "place": "medellin",
+    "reel": "https://www.instagram.com/reel/DeMvY8cFJpn/",
+    "caption": "Joel West Barish · Comuna 13",
+    "name": "Medellín",
+    "country": "Colombia",
+    "spotify": "playlist/5P91AgItRftuIFkCEQusyC",
+    "playlistTitle": "The Sound of Medellín CO"
+   },
+   "why": "Colombian cumbia is danced at free public dance afternoons across Medellin, in mall halls and neighbourhood streets alike.",
+   "status": "ok"
+  },
+  {
+   "date": "2026-12-12",
+   "culture": {
+    "genre": "dangdut",
+    "reel": "https://www.instagram.com/reel/DVymEVaEglR/",
+    "caption": "OMWAWES · Indonesia",
+    "name": "Dangdut",
+    "spotify": "playlist/23N5nZsikX3zatEVraQKUD",
+    "playlistTitle": "The Pulse of Dangdut",
+    "wiki": "https://en.wikipedia.org/wiki/Dangdut",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Members_Royal_Crown_Music_HA_Concert_2.jpg/1280px-Members_Royal_Crown_Music_HA_Concert_2.jpg",
+    "credit": "Members Royal Crown Music HA Concert 2 · Royal mania indo · CC BY 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Members_Royal_Crown_Music_HA_Concert_2.jpg"
+   },
+   "place": {
+    "place": "jakarta",
+    "reel": "https://www.instagram.com/reel/DDKMmLlSXY2/",
+    "caption": "Ritadesy · Monas",
+    "name": "Jakarta",
+    "country": "Indonesia",
+    "spotify": "playlist/1LpzaNlBoXai5Pk15XFcO2",
+    "playlistTitle": "The Sound of Jakarta ID"
+   },
+   "why": "Dangdut, Indonesia's popular music built on melayu melody and hand drum rhythms, fills stages and celebrations across Jakarta.",
+   "status": "ok"
+  },
+  {
+   "date": "2026-12-13",
+   "culture": {
+    "genre": "samba",
+    "reel": "https://www.instagram.com/reel/DE_DtbTpKL4/",
+    "caption": "Escola de Samba Vai-Vai · Bixiga, Sao Paulo",
+    "name": "Samba",
+    "spotify": "playlist/4bms91WyguCn9JrqlvkifK",
+    "playlistTitle": "The Pulse of Samba",
+    "wiki": "https://en.wikipedia.org/wiki/Samba",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Originais_do_Samba.tif/lossy-page1-1280px-Originais_do_Samba.tif.jpg",
+    "credit": "Originais do Samba · Unknown author · Public domain",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Originais_do_Samba.tif"
+   },
+   "place": {
+    "place": "sao-paulo",
+    "reel": "https://www.instagram.com/reel/DUolOLQjR1y/",
+    "caption": "Jeferson Santos · Avenida Paulista",
+    "name": "São Paulo",
+    "country": "Brazil",
+    "spotify": "playlist/6MP0EKbToSg5mLY6oNOO0X",
+    "playlistTitle": "The Sound of São Paulo BR"
+   },
+   "why": "Sao Paulo's samba schools, with Vai-Vai of Bixiga among the oldest, rehearse through the year for the Anhembi carnival parade.",
+   "status": "ok"
+  },
+  {
+   "date": "2026-12-14",
+   "culture": {
+    "genre": "chicago-house",
+    "reel": "https://www.instagram.com/reel/DDkx2K8v48J/",
+    "caption": "I Love House Music Chicago · The Point, Chicago",
+    "name": "Chicago House",
+    "spotify": "playlist/6qwD48tGbRLj6hXnYEWcm7",
+    "playlistTitle": "The Pulse of Chicago House",
+    "wiki": "https://en.wikipedia.org/wiki/Chicago_house",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Grammophone_Records.JPG/1280px-Grammophone_Records.JPG",
+    "credit": "Grammophone Records · t3xt · CC0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Grammophone_Records.JPG"
+   },
+   "place": {
+    "place": "chicago",
+    "reel": "https://www.instagram.com/reel/DdfEwlPxMAB/",
+    "caption": "Joe B · Chicago Riverwalk",
+    "name": "Chicago, Illinois",
+    "country": "United States",
+    "spotify": "playlist/6UhIdjRWhofrYI32vzVuh9",
+    "playlistTitle": "The Sound of Chicago Illinois US"
+   },
+   "why": "House music was born in Chicago clubs, and the city's house DJs still pack dancefloors across the city.",
+   "status": "ok"
   }
  ]
 }
