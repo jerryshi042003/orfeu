@@ -980,6 +980,162 @@
    },
    "why": "House music was born in Chicago clubs, and the city's house DJs still pack dancefloors across the city.",
    "status": "ok"
+  },
+  {
+   "date": "2026-12-15",
+   "culture": {
+    "genre": "bachata",
+    "reel": "https://www.instagram.com/reel/DTsnyr2DRYv/",
+    "caption": "Rusa Famosa · Santo Domingo Bachata Festival",
+    "name": "Bachata",
+    "spotify": "playlist/7gNCVZ5IkLkANU7PEFI7ld",
+    "playlistTitle": "The Pulse of Bachata",
+    "wiki": "https://en.wikipedia.org/wiki/Bachata_(music)",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/IBPA_22696_-_A_nova_edi%C3%A7%C3%A3o_do_projeto_Salseando_e_Bachateando_estar%C3%A1_-_2019-02-05_-_Nando_Espinosa_Fotografia-SMC_PMPA.jpg/1280px-IBPA_22696_-_A_nova_edi%C3%A7%C3%A3o_do_projeto_Salseando_e_Bachateando_estar%C3%A1_-_2019-02-05_-_Nando_Espinosa_Fotografia-SMC_PMPA.jpg",
+    "credit": "IBPA 22696 - A nova edição do projeto Salseando e Bachateando estará… · Nando Espinosa Fotografia/SMC PMPA · Attribution",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:IBPA_22696_-_A_nova_edi%C3%A7%C3%A3o_do_projeto_Salseando_e_Bachateando_estar%C3%A1_-_2019-02-05_-_Nando_Espinosa_Fotografia-SMC_PMPA.jpg"
+   },
+   "place": {
+    "place": "santo-domingo",
+    "reel": "https://www.instagram.com/reel/DZS0EW-xVF6/",
+    "caption": "Genaro Martin Deleon · Zona Colonial",
+    "name": "Santo Domingo",
+    "country": "Dominican Republic",
+    "spotify": "playlist/34wU6dhyWpdIldF9C0JIV0",
+    "playlistTitle": "The Sound of Santo Domingo DO"
+   },
+   "why": "Bachata was born in the Dominican Republic, and Santo Domingo is its capital, where dancers gather for its bachata festival.",
+   "status": "ok"
+  },
+  {
+   "date": "2026-12-16",
+   "culture": {
+    "genre": "mariachi",
+    "reel": "https://www.instagram.com/reel/DZvxV5rluN5/",
+    "caption": "Julia Trujillo Fregoso · Guadalajara",
+    "name": "Mariachi",
+    "spotify": "playlist/0qdVYOb42dtSPU2isg0Fbq",
+    "playlistTitle": "The Pulse of Mariachi",
+    "wiki": "https://en.wikipedia.org/wiki/Mariachi",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/MX_MM_CANTEMOS_A_MAM%C3%81_DESDE_CASA_%2849864889988%29.jpg/1280px-MX_MM_CANTEMOS_A_MAM%C3%81_DESDE_CASA_%2849864889988%29.jpg",
+    "credit": "MX MM CANTEMOS A MAMÁ DESDE CASA (49864889988) · Milton Martínez / Secretaría de Cultura de la Ciudad de México from México · CC BY 2.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:MX_MM_CANTEMOS_A_MAM%C3%81_DESDE_CASA_(49864889988).jpg"
+   },
+   "place": {
+    "place": "guanajuato",
+    "reel": "https://www.instagram.com/reel/DfPWsEQt6gK/",
+    "caption": "Arzalan khan · Plaza de la Paz, Guanajuato",
+    "name": "Guanajuato",
+    "country": "Mexico",
+    "spotify": "playlist/0tav6YLtkjWyipOh2EsHx2",
+    "playlistTitle": "The Sound of Guanajuato MX"
+   },
+   "why": "Mariachi is the sound of Jalisco and the Bajío, and Guanajuato's callejoneadas keep its street serenade tradition alive.",
+   "status": "ok"
+  },
+  {
+   "date": "2026-12-17",
+   "culture": {
+    "genre": "detroit-techno",
+    "reel": "https://www.instagram.com/reel/DYxPZ8Bt16a/",
+    "caption": "Eli Brown · Movement festival, Detroit",
+    "name": "Detroit Techno",
+    "spotify": "playlist/7cm4tt6sv3jeOLhIFcsODO",
+    "playlistTitle": "The Pulse of Detroit Techno",
+    "wiki": "https://en.wikipedia.org/wiki/Detroit_techno",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/The_Belleville_Three_at_The_Detroit_Masonic_Temple_2017_2.png/1280px-The_Belleville_Three_at_The_Detroit_Masonic_Temple_2017_2.png",
+    "credit": "The Belleville Three at The Detroit Masonic Temple 2017 2 · PeRshGo · CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:The_Belleville_Three_at_The_Detroit_Masonic_Temple_2017_2.png"
+   },
+   "place": {
+    "place": "detroit",
+    "reel": "https://www.instagram.com/reel/DW_mjq_Efui/",
+    "caption": "Metro Detroiter · Downtown Detroit",
+    "name": "Detroit, Michigan",
+    "country": "United States",
+    "spotify": "playlist/3JCBPwsE24EuNiRMu4vKJE",
+    "playlistTitle": "The Sound of Detroit Michigan US"
+   },
+   "why": "Techno was created in Detroit in the 1980s, and its Movement festival still brings the city together every year.",
+   "status": "ok"
+  },
+  {
+   "date": "2026-12-18",
+   "culture": {
+    "genre": "salsa",
+    "reel": "https://www.instagram.com/reel/DQ1W1CvjALT/",
+    "caption": "Boogie Boy B · Cali, Colombia",
+    "name": "Salsa",
+    "spotify": "playlist/6VzySrA2aSOPu7nuCeGwv3",
+    "playlistTitle": "The Pulse of Salsa",
+    "wiki": "https://en.wikipedia.org/wiki/Salsa_music",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/2006-06-03_Congas1.JPG/1280px-2006-06-03_Congas1.JPG",
+    "credit": "2006-06-03 Congas1 · Stephan Czuratis (Jazz-face at de.wikipedia · CC BY-SA 3.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2006-06-03_Congas1.JPG"
+   },
+   "place": {
+    "place": "cali",
+    "reel": "https://www.instagram.com/reel/DT5BbwyiI24/",
+    "caption": "Pablo Hasday · Cristo Rey",
+    "name": "Cali",
+    "country": "Colombia",
+    "spotify": "playlist/0njloMKUXOe61T958Fd5mZ",
+    "playlistTitle": "The Sound of Cali CO"
+   },
+   "why": "Cali calls itself the world capital of salsa, and its fast caleña style is danced in its streets and clubs every night.",
+   "status": "ok"
+  },
+  {
+   "date": "2026-12-19",
+   "culture": {
+    "genre": "argentine-rock",
+    "reel": "https://www.instagram.com/reel/DGZjrrvuLhV/",
+    "caption": "Divididos · Estadio Obras, Buenos Aires",
+    "name": "Argentine Rock",
+    "spotify": "playlist/3IyoGm8A5EFKLgZciN8QkP",
+    "playlistTitle": "The Pulse of Argentine Rock",
+    "wiki": "https://en.wikipedia.org/wiki/Argentine_rock",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Almendra_y_Manal.png/1280px-Almendra_y_Manal.png",
+    "credit": "Almendra y Manal · Unknown author · Public domain",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Almendra_y_Manal.png"
+   },
+   "place": {
+    "place": "buenos-aires",
+    "reel": "https://www.instagram.com/reel/Da1e0FtsLG6/",
+    "caption": "Javi Elías · Caminito, Buenos Aires",
+    "name": "Buenos Aires",
+    "country": "Argentina",
+    "spotify": "playlist/1iyu1s4szp3ASCNSbGerzQ",
+    "playlistTitle": "The Sound of Buenos Aires AR"
+   },
+   "why": "Rock nacional grew up in Buenos Aires, and bands like Divididos still fill its historic Obras stadium.",
+   "status": "ok"
+  },
+  {
+   "date": "2026-12-20",
+   "culture": {
+    "genre": "bossa-nova",
+    "reel": "https://www.instagram.com/reel/DOHWWcxjbm5/",
+    "caption": "Celso Fonseca · Blue Note Rio",
+    "name": "Bossa Nova",
+    "spotify": "playlist/6uWTZiMIwLW4j511uHc7xI",
+    "playlistTitle": "The Pulse of Bossa Nova",
+    "wiki": "https://en.wikipedia.org/wiki/Bossa_nova",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Baden_Powell_no_Teatro_da_Praia%2C_1972.tif/lossy-page1-1280px-Baden_Powell_no_Teatro_da_Praia%2C_1972.tif.jpg",
+    "credit": "Baden Powell no Teatro da Praia, 1972 · Unknown author · Public domain",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Baden_Powell_no_Teatro_da_Praia,_1972.tif"
+   },
+   "place": {
+    "place": "rio-de-janeiro",
+    "reel": "https://www.instagram.com/reel/DNpp58Bu5AH/",
+    "caption": "Rana Ahsan · Christ the Redeemer",
+    "name": "Rio de Janeiro",
+    "country": "Brazil",
+    "spotify": "playlist/0nxQfhOoJtLPLgj1Miqf76",
+    "playlistTitle": "The Sound of Rio De Janeiro BR"
+   },
+   "why": "Bossa nova was born in Rio de Janeiro in the late 1950s, in the apartments and bars of Ipanema and Copacabana.",
+   "status": "ok"
   }
  ]
 }
